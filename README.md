@@ -6,7 +6,7 @@ that need attention. Runs unattended on a schedule.
 
 **Built with:** Claude Code, Gmail MCP, CLAUDE.md conventions.
 
-[▶ Watch 60-second demo](https://www.loom.com/share/YOUR_LOOM_ID)
+*Demo coming soon*
 
 ## Why this exists
 
