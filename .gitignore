@@ -1,0 +1,7 @@
+.omc/
+client_secret*.json
+*.json
+logs/
+.env
+token.json
+credentials.json
